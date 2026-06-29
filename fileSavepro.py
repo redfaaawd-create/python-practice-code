@@ -1,17 +1,3 @@
-#import pandas as pd
-#import os
-
-
-#file_name = "student.xlsx"
-
-#name = input("enter your name: ")
-
-#update_data = pd.DataFrame([name])
-
-#update_data.to_excel(file_name,index=True)
-
-#print("student data is saved to: ", {os.path.abspath(file_name)})
-
 
 import pandas as pd
 import os
