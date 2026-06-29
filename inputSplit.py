@@ -1,0 +1,5 @@
+inp1,inp2,inp3 = map(int,input().split())
+print(inp1)
+print(inp2)
+print(inp3)
+print(type(inp3))
